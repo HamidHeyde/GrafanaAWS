@@ -1,3 +1,5 @@
+Simple Grafana connected app with default `getWebInstrumentations` and `reactIntegration`
+
 ## Project Structure
 
 The project is divided into two main folders:
